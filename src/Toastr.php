@@ -13,7 +13,7 @@ class Toastr
      * @param  string|null  $title
      * @return void
      */
-    public static function info(string $message, string $title = null)
+    public static function info(string $message, ?string $title = null)
     {
         self::message('info', $message, $title);
     }
@@ -25,7 +25,7 @@ class Toastr
      * @param  string|null  $title
      * @return void
      */
-    public static function warning(string $message, string $title = null)
+    public static function warning(string $message, ?string $title = null)
     {
         self::message('warning', $message, $title);
     }
@@ -37,7 +37,7 @@ class Toastr
      * @param  string|null  $title
      * @return void
      */
-    public static function success(string $message, string $title = null)
+    public static function success(string $message, ?string $title = null)
     {
         self::message('success', $message, $title);
     }
@@ -49,7 +49,7 @@ class Toastr
      * @param  string|null  $title
      * @return void
      */
-    public static function error(string $message, string $title = null)
+    public static function error(string $message, ?string $title = null)
     {
         self::message('error', $message, $title);
     }
@@ -124,7 +124,7 @@ class Toastr
      * @return void
      */
 
-    private static function message(string $type, string $message, string $title = null)
+    private static function message(string $type, string $message, ?string $title = null)
     {
         $toastr = Session::get('toastr', []);
 
